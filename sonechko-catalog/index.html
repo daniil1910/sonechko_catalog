@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sonechko</p>
+          <h1>Каталог</h1>
+        </div>
+        <span class="count" id="count">0</span>
+      </header>
+
+      <section class="tools">
+        <input id="search" type="search" placeholder="Пошук товару">
+        <div class="chips" id="categories"></div>
+      </section>
+
+      <section class="grid" id="products"></section>
+    </main>
+
+    <template id="product-template">
+      <article class="product">
+        <div class="photo-wrap">
+          <img class="photo" alt="">
+          <span class="badge"></span>
+        </div>
+        <div class="body">
+          <p class="category"></p>
+          <h2 class="name"></h2>
+          <p class="meta"></p>
+          <div class="bottom">
+            <strong class="price"></strong>
+            <button class="interest" type="button">Цікавить</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
